@@ -1,6 +1,8 @@
 🏦 Power BI Project | Bank Customer Segmentation Dashboard
 
-This project presents a comprehensive Bank Customer Segmentation Dashboard developed in Power BI. The dashboard provides deep insights into customer demographics, financial behavior, and segmentation patterns, helping banks make informed decisions to improve customer retention, acquisition, and profitability.                                                                                                Key Insights Delivered:
+This project presents a comprehensive Bank Customer Segmentation Dashboard developed in Power BI. The dashboard provides deep insights into customer demographics, financial behavior, and segmentation patterns, helping banks make informed decisions to improve customer retention, acquisition, and profitability.                                                                                               
+
+Key Insights Delivered:
 
 Employee distribution by department and employment status
 
